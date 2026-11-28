@@ -1,4 +1,4 @@
-# Benjamin Ecker
+# Benjamin Ecker - Cislunar AI
 
 My portfolio, currently a work in progress. But even progress is a work in progress, so that doesn't matter.
 
